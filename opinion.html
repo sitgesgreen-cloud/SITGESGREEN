@@ -4,20 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Tu opinión — Sitges Green</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#12301F">
+<title>Tu opinión — Jardinería Sitges Green</title>
+<link rel="icon" type="image/png" sizes="32x32" href="imagenes/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="imagenes/favicon-512.png">
+<link rel="apple-touch-icon" href="imagenes/favicon-512.png">
 <link rel="stylesheet" href="styles.css">
 <style>
   body{background:var(--deep)}
   .op-wrap{width:min(580px,92vw);margin:28px auto 40px;padding:32px 28px 36px;background:var(--paper);border-radius:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
   .rate-label{font-weight:600;color:var(--green);min-height:1.6em;margin:6px 0 0}
-  .count{font-size:.9rem;color:var(--stone);text-align:right;margin-top:4px}
+  .count{font-size:.9rem;color:var(--muted);text-align:right;margin-top:4px}
   .field textarea{min-height:130px}
   .op-brand{display:flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;margin-bottom:34px}
+  .op-brand img{width:40px;height:40px}
   .op-wrap h1{font-size:clamp(2rem,7vw,2.8rem);margin-bottom:12px}
-  .op-wrap .intro{color:var(--stone);margin:0 0 28px}
+  .op-wrap .intro{color:var(--muted);margin:0 0 28px}
   .stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px;border:0;padding:0;margin:0}
   .stars input{position:absolute;opacity:0;pointer-events:none}
   .stars label{font-size:3rem;line-height:1;cursor:pointer;color:var(--line);margin:0;padding:0 2px}
@@ -26,24 +28,23 @@
   .hp{position:absolute;left:-9999px}
   .op-wrap .btn{width:100%;margin-top:6px}
   .op-wrap .btn[disabled]{opacity:.6;cursor:wait}
-  .op-note{font-size:.9rem;color:var(--stone);margin-top:14px}
+  .op-note{font-size:.9rem;color:var(--muted);margin-top:14px}
   .op-ok{display:none;text-align:left}
   .op-ok h2{font-size:2rem;margin-bottom:12px}
   .op-ok a{color:var(--green);font-weight:600}
-  .lang-switch{display:flex;gap:4px;margin-left:auto}
-  .lang-switch button{font-family:inherit;font-size:1rem;font-weight:600;cursor:pointer;background:transparent;border:1px solid var(--line);color:var(--stone);padding:5px 9px;border-radius:8px}
-  .lang-switch button.active{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
+  .op-tag{margin-top:18px;font-style:italic;color:var(--green)}
 </style>
 </head>
 <body>
 <div class="op-wrap">
   <div class="op-brand">
     <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none">
-      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M12 22V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-        <path d="M12 13c0-4 3-7 8-7 0 4-3.2 7-8 7Z" fill="#2F6B4A"/>
-        <path d="M12 18c0-3.2-2.6-5.6-6.5-5.6 0 3.3 2.7 5.6 6.5 5.6Z" fill="#9DB6A2"/>
-      </svg>Sitges Green</a>
+      <img src="imagenes/web/symbol-128.png" width="40" height="40" alt="">
+      <span class="brand-text">
+        <span class="brand-j">Jardinería</span>
+        <span class="brand-n">Sitges Green</span>
+      </span>
+    </a>
     <div class="lang-switch" role="group" aria-label="Idioma">
       <button type="button" data-lang="es" class="active">ES</button>
       <button type="button" data-lang="ca">CA</button>
@@ -93,10 +94,12 @@
     <h2 data-i18n="ok.h">¡Gracias!</h2>
     <p data-i18n="ok.p">Hemos recibido tu opinión. La publicaremos en la web en cuanto la revisemos.</p>
     <p><a href="index.html" data-i18n="ok.a">Volver a la web</a></p>
+    <p class="op-tag">Beauty is worth it.</p>
   </div>
 </div>
 
-<script src="supabase-config.js"></script>
+<!-- Fill in reviews-config.js yourself. This draft has placeholder values only. Do not put real keys in a public repository. -->
+<script src="reviews-config.js"></script>
 <script>
 var T={
  es:{h1:"¿Qué tal fue el trabajo en tu jardín?",intro:"Tu opinión ayuda a otros vecinos a decidirse. Son solo 30 segundos.","l.puntos":"Puntuación","l.nombre":"Tu nombre","l.poblacion":"Población","l.comentario":"Tu comentario","ph.nombre":"Nombre y inicial del apellido","ph.poblacion":"Ej.: Sitges","ph.comentario":"Qué hicimos y qué te pareció",btn:"Enviar opinión",nota:"Revisamos cada opinión antes de publicarla en la web.","ok.h":"¡Gracias!","ok.p":"Hemos recibido tu opinión. La publicaremos en la web en cuanto la revisemos.","ok.a":"Volver a la web",rate:["","Mal","Mejorable","Bien","Muy bien","¡Excelente!"],err:"No se pudo enviar. Revisa tu conexión e inténtalo otra vez."},
@@ -121,13 +124,22 @@ var s="";try{s=localStorage.getItem("sg_lang")||""}catch(e){}
 if(!s){var n=(navigator.language||"es").slice(0,2);s=T[n]?n:"es"}
 apply(s);
 
+/* Same form ids, field names and payload as before (nombre, poblacion, estrellas, texto, idioma).
+   Reads reviews-config.js (REVIEWS_URL / REVIEWS_KEY). Placeholder values are treated as "not configured". */
+function reviewsEndpoint(){
+  var url=window.REVIEWS_URL||window.SUPABASE_URL||"";
+  var key=window.REVIEWS_KEY||window.SUPABASE_KEY||"";
+  var placeholder=/REPLACE_WITH_YOUR_|TU-PROYECTO|TU-CLAVE|^$/.test(url)||/REPLACE_WITH_YOUR_|TU-CLAVE|^$/.test(key);
+  return {url:url,key:key,ok:!placeholder};
+}
 document.getElementById("op-form").addEventListener("submit",function(ev){
   ev.preventDefault();
   var f=ev.target,btn=document.getElementById("send"),err=document.getElementById("err");
   err.textContent="";
   function done(){document.getElementById("formbox").style.display="none";document.getElementById("ok").style.display="block";window.scrollTo(0,0)}
-  if(f.elements["bot-field"].value){done();return}   /* robot: fingimos que ha ido bien */
-  if(!window.SUPABASE_URL||window.SUPABASE_URL.indexOf("TU-PROYECTO")>-1){err.textContent=T[lang].err;return}
+  if(f.elements["bot-field"].value){done();return}
+  var cfg=reviewsEndpoint();
+  if(!cfg.ok){err.textContent=T[lang].err;return}
   btn.disabled=true;
   var data={
     nombre:f.elements["nombre"].value.trim(),
@@ -136,9 +148,9 @@ document.getElementById("op-form").addEventListener("submit",function(ev){
     texto:f.elements["comentario"].value.trim(),
     idioma:lang
   };
-  fetch(window.SUPABASE_URL+"/rest/v1/opiniones",{
+  fetch(cfg.url+"/rest/v1/opiniones",{
     method:"POST",
-    headers:{"apikey":window.SUPABASE_KEY,"Content-Type":"application/json","Prefer":"return=minimal"},
+    headers:{"apikey":cfg.key,"Content-Type":"application/json","Prefer":"return=minimal"},
     body:JSON.stringify(data)
   }).then(function(r){if(!r.ok)throw new Error();done()})
     .catch(function(){err.textContent=T[lang].err;btn.disabled=false});

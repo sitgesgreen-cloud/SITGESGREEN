@@ -3,65 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sitges Green — Mantenimiento y diseño de jardines</title>
-<meta name="description" content="Mantenimiento de jardines, diseño y paisajismo, poda y tala, riego y césped en el Garraf y Baix Penedès.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="imagenes/logo.png">
+<title>Jardinería Sitges Green — Mantenimiento y diseño de jardines</title>
+<meta name="description" content="Jardinería Sitges Green. Mantenimiento, diseño, poda y tala, riego y césped en Sitges, Vilanova i la Geltrú y la comarca del Garraf.">
+<meta name="theme-color" content="#12301F">
+<link rel="canonical" href="https://sitgesgreen.com/">
+<link rel="alternate" hreflang="es" href="https://sitgesgreen.com/?lang=es">
+<link rel="alternate" hreflang="ca" href="https://sitgesgreen.com/?lang=ca">
+<link rel="alternate" hreflang="en" href="https://sitgesgreen.com/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sitgesgreen.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jardinería Sitges Green">
+<meta property="og:title" content="Jardinería Sitges Green — Mantenimiento y diseño de jardines">
+<meta property="og:description" content="Jardinería Sitges Green. Mantenimiento, diseño, poda y tala, riego y césped en Sitges, Vilanova i la Geltrú y la comarca del Garraf.">
+<meta property="og:url" content="https://sitgesgreen.com/">
+<meta property="og:image" content="https://sitgesgreen.com/imagenes/web/work-pool-flowers.jpg">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="ca_ES">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="imagenes/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="imagenes/favicon-512.png">
+<link rel="apple-touch-icon" href="imagenes/favicon-512.png">
 <link rel="stylesheet" href="styles.css">
-<style>
-  .lang-switch{display:flex;gap:4px;margin-left:18px;flex:none}
-  .lang-switch button{
-    font-family:inherit;font-size:1rem;font-weight:600;cursor:pointer;
-    background:transparent;border:1px solid var(--line);color:var(--stone);
-    padding:5px 9px;border-radius:8px;
-  }
-  .lang-switch button.active{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
-  @media(max-width:820px){.lang-switch{margin-left:auto;order:2}}
-
-  /* logo dentro de la parte verde */
-  .callcard-logo{display:block;width:100%;max-width:260px;height:auto;margin:0 auto 20px;border-radius:20px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-  /* vídeos lado a lado, más anchos que el resto de la página */
-  .video-grid{
-    --video-ratio:3/4;            /* 9/16 = vídeo entero, sin recortar · 1/1 = cuadrado */
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:24px;
-    width:min(1180px,94vw);
-    position:relative;left:50%;transform:translateX(-50%);
-  }
-  .video-item{aspect-ratio:var(--video-ratio);border-radius:24px;padding:0;background:#000;position:relative}
-  .video-item video{object-fit:cover;background:#000}
-  @media(max-width:560px){
-    .video-grid{grid-template-columns:1fr;width:100%;max-width:480px;left:auto;transform:none;margin-inline:auto}
-  }
-  .video-label{
-    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
-    padding:8px 16px;border-radius:999px;
-    background:rgba(0,0,0,.45);color:#fff;
-    font-size:.95rem;font-weight:500;white-space:nowrap;
-    pointer-events:none;transition:opacity .25s;
-  }
-  .video-item.playing .video-label{opacity:0}
-</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LandscapingBusiness",
+  "name": "Jardinería Sitges Green",
+  "url": "https://sitgesgreen.com/",
+  "email": "sitgesgreen@gmail.com",
+  "image": "https://sitgesgreen.com/imagenes/web/work-pool-flowers.jpg",
+  "telephone": ["+34674532091", "+34682773589"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "18:00"
+  }],
+  "areaServed": [
+    {"@type": "City", "name": "Sitges"},
+    {"@type": "City", "name": "Vilanova i la Geltrú"},
+    {"@type": "City", "name": "Cubelles"},
+    {"@type": "City", "name": "Cunit"},
+    {"@type": "City", "name": "Calafell"},
+    {"@type": "City", "name": "Sant Pere de Ribes"},
+    {"@type": "AdministrativeArea", "name": "Garraf"}
+  ]
+}
+</script>
 </head>
-<body>
+<body class="reviews-pending">
+<a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top">
-      <svg class="mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M12 22V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-        <path d="M12 13c0-4 3-7 8-7 0 4-3.2 7-8 7Z" fill="#2F6B4A"/>
-        <path d="M12 18c0-3.2-2.6-5.6-6.5-5.6 0 3.3 2.7 5.6 6.5 5.6Z" fill="#9DB6A2"/>
-      </svg>
-      Sitges Green
+      <img src="imagenes/web/symbol-128.png" width="40" height="40" alt="">
+      <span class="brand-text">
+        <span class="brand-j">Jardinería</span>
+        <span class="brand-n">Sitges Green</span>
+      </span>
     </a>
-    <nav class="nav-links">
+    <nav class="nav-links" aria-label="Principal">
       <a href="#servicios" data-i18n="nav.servicios">Servicios</a>
-      <a href="#fotos" data-i18n="nav.fotos">Galería</a>
-      <a href="#videos" data-i18n="nav.videos">En acción</a>
-      <a href="#opiniones" data-i18n="nav.opiniones">Opiniones</a>
+      <a href="#trabajos" data-i18n="nav.trabajos">Trabajos</a>
+      <a href="#proceso" data-i18n="nav.proceso">Cómo trabajamos</a>
+      <a href="#zona" data-i18n="nav.zona">Zona</a>
+      <!-- [OWNER] The Opiniones nav link, heading and empty state are hidden until approved reviews exist. To show them, set SHOW_REVIEWS_SECTION to true at the top of opiniones.js. The "leave a review" card stays visible. -->
+      <a class="nav-opiniones" href="#opiniones" data-i18n="nav.opiniones">Opiniones</a>
       <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
     </nav>
     <div class="lang-switch" role="group" aria-label="Idioma">
@@ -69,35 +78,53 @@
       <button type="button" data-lang="ca">CA</button>
       <button type="button" data-lang="en">EN</button>
     </div>
-    <a class="nav-call" href="tel:+34674532091">674 532 091</a>
+    <a class="nav-call" href="tel:+34674532091" aria-label="WhatsApp / Llamadas: 674 532 091">
+      <span class="num">674 532 091</span>
+      <span class="word" data-i18n="nav.llamar">Llamar</span>
+    </a>
   </div>
 </header>
 
 <main id="top">
-
-  <!-- HERO -->
-  <div class="hero wrap">
+  <div class="hero wrap" id="contenido">
     <div class="hero-grid">
-      <div class="rise">
-        <span class="zone"><span class="dot"></span> <span data-i18n="hero.zone">Garraf y Baix Penedès</span></span>
-        <h1 data-i18n="hero.h1">Tu jardín cuidado<br>todo el año.</h1>
-        <p class="lead" data-i18n="hero.lead">Mantenimiento, diseño, poda y riego para casas, comunidades y empresas. Presupuesto sin compromiso y visita en 48&nbsp;horas.</p>
+      <div>
+        <span class="eyebrow"><span class="dot"></span> <span data-i18n="hero.zone">Sitges, Vilanova i la Geltrú y la comarca del Garraf</span></span>
+        <h1 data-i18n="hero.h1">Cuidar un jardín es cuidar algo vivo.</h1>
+        <p class="lead" data-i18n="hero.lead">Mantenimiento, diseño, poda y tala, riego y césped para casas, comunidades y empresas. Un equipo propio que trabaja con oficio y constancia, temporada tras temporada.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lime" id="hero-wa" href="https://wa.me/34674532091" target="_blank" rel="noopener" data-i18n="hero.wa">Escríbenos por WhatsApp</a>
+          <a class="btn btn-primary" href="tel:+34674532091">674 532 091</a>
+        </div>
+        <p class="tagline">Beauty is worth it.</p>
       </div>
-      <div class="callcard rise">
-        <img class="callcard-logo" src="imagenes/logo-completo.png" alt="Sitges Green — Gardens · Irrigation · Design">
-        <span class="k" data-i18n="hero.callk">Llámanos y lo vemos hoy mismo</span>
-        <a class="tel" href="tel:+34674532091">674 532 091</a>
-        <a class="tel2" href="tel:+34682773589">682 773 589</a>
-        <p class="hours" data-i18n="hero.hours">Lunes a viernes, 8:00–18:00 </p>
-        <a class="wa" href="https://wa.me/34674532091" target="_blank" rel="noopener" data-i18n="hero.wa">Escribir por WhatsApp</a>
+      <div class="hero-media">
+        <!-- [OWNER] Hero video (videos/site-video-5.mp4) is a face-free cut of the cleaned, CapCut-free source, still at 464×762. Stretches that showed people were removed; the original full compilation is not in this folder. It is shown as a contained portrait so it is not stretched across a wide desktop. The low resolution is noted here and in the pull request, not hidden. -->
+        <video autoplay muted loop playsinline preload="metadata" poster="imagenes/web/poster-hero.jpg" aria-label="Trabajo de jardinería en un césped de la comarca del Garraf">
+          <source src="videos/site-video-5.mp4" type="video/mp4">
+        </video>
+        <img class="hero-lockup" src="imagenes/lockup-stacked-DRAFT-typeset-v1.png" width="200" alt="Jardinería Sitges Green">
       </div>
     </div>
   </div>
 
-  <!-- SERVICIOS -->
+  <section class="philosophy" id="filosofia" aria-labelledby="phil-title">
+    <div class="wrap phil-grid">
+      <div>
+        <p class="kicker" style="color:var(--lime)" data-i18n="phil.kicker">Oficio</p>
+        <h2 id="phil-title" data-i18n="phil.h2">El verde es más que un color. Representa la vida.</h2>
+        <p class="phil-line">Beauty is worth it.</p>
+      </div>
+      <p data-i18n="phil.p">Un jardín no es un telón de fondo: pide conocimiento, tiempo y dedicación, temporada tras temporada. Mantenimiento, diseño, poda y tala, riego y césped.</p>
+    </div>
+  </section>
+
   <section id="servicios" class="wrap">
     <div class="sec-head">
-      <h2 data-i18n="servicios.h2">Servicios</h2>
+      <div>
+        <p class="kicker" data-i18n="servicios.kicker">Qué hacemos</p>
+        <h2 data-i18n="servicios.h2">Servicios</h2>
+      </div>
       <p data-i18n="servicios.sub">Trabajos puntuales o contratos de mantenimiento con visitas periódicas.</p>
     </div>
     <div class="svc">
@@ -108,101 +135,110 @@
       </div>
       <div class="svc-row">
         <h3 data-i18n="servicios.s2.h">Diseño y paisajismo</h3>
-        <p data-i18n="servicios.s2.p">Proyecto completo del jardín: distribución, selección de plantas adaptadas al clima mediterráneo, caminos, iluminación y obra.</p>
-        <span class="tag" data-i18n="servicios.s2.tag">Con planos previos</span>
+        <p data-i18n="servicios.s2.p">Diseñamos el jardín: distribución, plantas adaptadas al clima mediterráneo, caminos, iluminación y ejecución.</p>
+        <span class="tag" data-i18n="servicios.s2.tag">Jardines nuevos y mejoras</span>
       </div>
       <div class="svc-row">
         <h3 data-i18n="servicios.s3.h">Poda y tala de árboles</h3>
-        <p data-i18n="servicios.s3.p">Poda de formación y saneamiento, retirada de ramas peligrosas y tala controlada con retirada de restos incluida.</p>
-        <span class="tag" data-i18n="servicios.s3.tag">Otoño e invierno</span>
+        <!-- [OWNER: 'retirada de restos incluida' held until a rule exists] -->
+        <p data-i18n="servicios.s3.p">Poda de formación y saneamiento, retirada de ramas peligrosas y tala controlada.</p>
+        <span class="tag" data-i18n="servicios.s3.tag">Árboles y setos</span>
       </div>
       <div class="svc-row">
         <h3 data-i18n="servicios.s4.h">Riego y césped</h3>
         <p data-i18n="servicios.s4.p">Instalación y reparación de riego automático por goteo o aspersión, programadores, y plantación o resiembra de césped.</p>
-        <span class="tag" data-i18n="servicios.s4.tag">Ahorro de agua</span>
+        <span class="tag" data-i18n="servicios.s4.tag">Agua y suelo</span>
+      </div>
+      <div class="svc-row">
+        <h3 data-i18n="servicios.s5.h">Cuidado mientras estás fuera</h3>
+        <p data-i18n="servicios.s5.p">Mantenemos el jardín con visitas regulares mientras no estás, para que lo encuentres en buenas condiciones a tu vuelta.</p>
+        <span class="tag" data-i18n="servicios.s5.tag">Todo el año</span>
       </div>
     </div>
   </section>
 
-  <!-- SOBRE NOSOTROS -->
+  <section id="audiencias" class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="kicker" data-i18n="aud.kicker">Para quién</p>
+        <h2 data-i18n="aud.h2">Casas, comunidades y empresas</h2>
+      </div>
+      <p data-i18n="aud.sub">El mismo oficio, adaptado a cada tipo de jardín.</p>
+    </div>
+    <div class="aud-grid">
+      <article class="aud-card">
+        <h3 data-i18n="aud.h.casas">Casas particulares</h3>
+        <p data-i18n="aud.p.casas">Cuidamos el jardín de casa, también mientras los dueños están fuera, para que el espacio se mantenga vivo y en orden a lo largo del año.</p>
+      </article>
+      <article class="aud-card">
+        <h3 data-i18n="aud.h.com">Comunidades</h3>
+        <p data-i18n="aud.p.com">Mantenimiento regular de zonas comunes: césped, setos, riego y limpieza, con un equipo propio y una planificación clara.</p>
+      </article>
+      <article class="aud-card">
+        <h3 data-i18n="aud.h.emp">Empresas</h3>
+        <p data-i18n="aud.p.emp">Cuidado de los jardines de negocios y propiedades, para que el exterior esté a la altura de quien llega cada día.</p>
+      </article>
+    </div>
+  </section>
+
   <section id="sobre" class="sobre">
     <div class="wrap sobre-grid">
-      <div class="sobre-photo" data-photo-slot="equipo">
-        <img src="imagenes/WhatsApp%20Image%202026-09-24%20at%2015.57.21.jpeg" alt="Jardín con piscina y flores en Sitges">
+      <div class="sobre-photo">
+        <img src="imagenes/web/work-pool-flowers.jpg" width="800" height="1000" alt="Jardín con piscina y flores en la comarca">
       </div>
       <div class="sobre-text">
+        <p class="kicker" data-i18n="sobre.kicker">Quiénes somos</p>
         <h2 data-i18n="sobre.h2">Gente de aquí, cuidando jardines de aquí</h2>
-        <p data-i18n="sobre.p1">Sitges Green nace en el Garraf. Conocemos el clima de la costa, el viento, la tierra y las plantas que aguantan bien el verano seco y el salitre, así que el jardín no solo queda bonito el primer mes: sigue así todo el año.</p>
-        <p data-i18n="sobre.p2">Trabajamos con equipo propio, sin subcontratar, y con presupuesto cerrado antes de empezar.</p>
-        <div class="sobre-stats">
-          <div><b>+8</b><span data-i18n="sobre.stat1">años en la zona</span></div>
-          <div><b>6</b><span data-i18n="sobre.stat2">poblaciones cubiertas</span></div>
-          <div><b>48h</b><span data-i18n="sobre.stat3">para la primera visita</span></div>
-        </div>
+        <p data-i18n="sobre.p1">Jardinería Sitges Green nace en la comarca del Garraf. Conocemos el clima de la costa, el viento, la tierra y las plantas que aguantan el verano seco y el salitre. Por eso el jardín no queda bonito solo el primer mes: sigue así todo el año.</p>
+        <p data-i18n="sobre.p2">Trabajamos con equipo propio y medimos el cuidado en temporadas, no en una sola visita.</p>
+        <p class="sobre-note" data-i18n="sobre.note">Llevamos +8 años en la zona.</p>
       </div>
     </div>
   </section>
 
-  <!-- FOTOS -->
-  <section id="fotos" class="wrap">
+  <section id="trabajos" class="wrap">
     <div class="sec-head">
-      <h2 data-i18n="fotos.h2">Jardines</h2>
-      <p data-i18n="fotos.sub">Un paseo por algunos de los rincones que hemos cuidado en la zona.</p>
+      <div>
+        <p class="kicker" data-i18n="fotos.kicker">El trabajo</p>
+        <h2 data-i18n="fotos.h2">Jardines de la comarca</h2>
+      </div>
+      <p data-i18n="fotos.sub">Algunos de los rincones que hemos cuidado en la comarca del Garraf.</p>
     </div>
     <div class="galeria-grid">
-      <div class="galeria-item" data-photo-slot="foto-1">
-        <img src="imagenes/WhatsApp%20Image%202026-09-24%20at%2015.56.56.jpeg" alt="Jardín en Sitges">
-      </div>
-      <div class="galeria-item" data-photo-slot="foto-2">
-        <img src="imagenes/WhatsApp%20Image%202026-09-24%20at%2016.11.06.jpeg" alt="Jardín en Sitges">
-      </div>
-      <div class="galeria-item" data-photo-slot="foto-3">
-        <img src="imagenes/WhatsApp%20Image%202026-10-26%20at%2001.52.09.jpeg" alt="Jardín en Sitges">
-      </div>
+      <figure class="galeria-item span-2"><img src="imagenes/web/work-pool-flowers.jpg" alt="Jardín con piscina y flores en la comarca" width="800" height="600"></figure>
+      <figure class="galeria-item"><img src="imagenes/web/work-lawn.jpg" alt="Césped y árboles en un jardín de la comarca" width="600" height="800"></figure>
+      <figure class="galeria-item"><img src="imagenes/web/work-rose.jpg" alt="Rosa en un seto cuidado" width="600" height="800"></figure>
+      <figure class="galeria-item"><img src="imagenes/web/work-pots.jpg" alt="Plantas en macetas bajo un arco de jardín" width="600" height="800"></figure>
+      <figure class="galeria-item span-2"><img src="imagenes/web/work-steps.jpg" alt="Jardín con escaleras, palmeras y macetas" width="800" height="600"></figure>
+      <figure class="galeria-item"><img src="imagenes/web/work-pool-hedge.jpg" alt="Piscina y seto recortado en un jardín de la comarca" width="600" height="800"></figure>
     </div>
   </section>
 
-  <!-- VÍDEOS -->
   <section id="videos" class="wrap">
     <div class="sec-head">
-      <h2 data-i18n="videos.h2">Un jardín en movimiento</h2>
-      <p data-i18n="videos.sub">Tijeras, riego y mucho verde: mira cómo trabajamos.</p>
+      <div>
+        <p class="kicker" data-i18n="videos.kicker">En acción</p>
+        <h2 data-i18n="videos.h2">Cómo se ve el oficio</h2>
+      </div>
+      <p data-i18n="videos.sub">Césped, setos y árboles: mira cómo trabajamos.</p>
     </div>
     <div class="video-grid">
-      <div class="video-item" data-video-slot="video-1">
-        <span class="video-label" data-i18n="videos.play">▶ Pulsa para ver cómo trabajamos</span>
-        <video src="videos/WhatsApp%20Video%202026-10-26%20at%2002.48.56.mp4" controls playsinline preload="metadata"></video>
-      </div>
-      <div class="video-item" data-video-slot="video-2">
-        <span class="video-label" data-i18n="videos.play">▶ Pulsa para ver cómo trabajamos</span>
-        <video src="videos/WhatsApp%20Video%202026-10-26%20at%2002.15.51.mp4" controls playsinline preload="metadata"></video>
-      </div>
-      <div class="video-item" data-video-slot="video-3">
-        <span class="video-label" data-i18n="videos.play">▶ Pulsa para ver cómo trabajamos</span>
-        <video src="videos/VIDEO3.mp4" controls playsinline preload="metadata"></video>
-      </div>
-      <div class="video-item" data-video-slot="video-4">
-        <span class="video-label" data-i18n="videos.play">▶ Pulsa para ver cómo trabajamos</span>
-        <video src="videos/VIDEO1.mp4" controls playsinline preload="metadata"></video>
+      <div class="video-item">
+        <span class="video-label" data-i18n="videos.play">▶ Pulsa para ver</span>
+        <video controls playsinline preload="metadata" poster="imagenes/web/poster-hero.jpg" src="videos/site-video-5.mp4"></video>
       </div>
     </div>
+    <!-- [OWNER] Only a face-free cut of the cleaned site-video-5 is used here and in the hero. site-video-4.mp4 (the other cleaned clip) also shows identifiable people on ladders, so it is not used and is not in this folder, pending face consent. site-video-1.mp4 (person from behind/side) and site-video-3.mp4 (face clearly visible on a ladder) are also off the page and not in this folder. site-video-2.mp4 is unused, as on the live site. The stacked lock-up is a DRAFT typeset (raster symbol); a clean original vector is still preferred. -->
   </section>
 
-  <!-- OPINIONES: las tarjetas y el recuadro del QR los añade opiniones.js (lee opiniones.json) -->
-  <section id="opiniones" class="wrap">
-    <div class="sec-head">
-      <h2 data-i18n="opiniones.h2">Lo que dicen nuestros clientes</h2>
-      <p data-i18n="opiniones.sub">Opiniones reales de vecinos del Garraf y el Baix Penedès.</p>
-    </div>
-    <div class="opiniones-grid"></div>
-  </section>
-
-  <!-- PROCESO -->
   <section id="proceso" class="proceso">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-i18n="proceso.h2">Cómo trabajamos</h2>
-        <p data-i18n="proceso.sub">Del primer contacto al jardín terminado, sin sorpresas en el precio.</p>
+        <div>
+          <p class="kicker" data-i18n="proceso.kicker">El proceso</p>
+          <h2 data-i18n="proceso.h2">Cómo trabajamos</h2>
+        </div>
+        <p data-i18n="proceso.sub">Del primer contacto al jardín terminado, con un equipo propio.</p>
       </div>
       <div class="steps">
         <div class="step">
@@ -213,45 +249,59 @@
         <div class="step">
           <span class="n" data-i18n="proceso.paso2">Paso 2</span>
           <b data-i18n="proceso.p2.h">Visitamos y presupuestamos</b>
-          <p data-i18n="proceso.p2.p">Vamos a verlo en un plazo de 48 horas y te pasamos un presupuesto cerrado por escrito.</p>
+          <!-- [OWNER] "sin compromiso" vs a written quote remains held. This line keeps "presupuesto por escrito" because the live site already said it, plus the confirmed 24-hour visit. -->
+          <p data-i18n="proceso.p2.p">Visitamos tu jardín en 24 horas y te enviamos el presupuesto por escrito.</p>
         </div>
         <div class="step">
           <span class="n" data-i18n="proceso.paso3">Paso 3</span>
           <b data-i18n="proceso.p3.h">Hacemos el trabajo</b>
-          <p data-i18n="proceso.p3.p">Fecha acordada, equipo propio y retirada de restos vegetales incluida al terminar.</p>
+          <!-- [OWNER: 'retirada de restos incluida' held until a rule exists] -->
+          <p data-i18n="proceso.p3.p">Fecha acordada, equipo propio y trabajo terminado con cuidado.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ZONA -->
   <section id="zona" class="wrap">
     <div class="sec-head">
-      <h2 data-i18n="zona.h2">Dónde trabajamos</h2>
-      <p data-i18n="zona.sub">Si tu población no está en la lista, pregúntanos igualmente.</p>
+      <div>
+        <p class="kicker" data-i18n="zona.kicker">Dónde</p>
+        <h2 data-i18n="zona.h2">6 poblaciones en la comarca del Garraf: Sitges, Vilanova i la Geltrú, Cubelles, Cunit, Calafell y Sant Pere de Ribes</h2>
+      </div>
     </div>
-    <ul class="zonas">
-      <li>Sitges</li>
-      <li>Vilanova i la Geltrú</li>
-      <li>Cubelles</li>
-      <li>Garraf</li>
-      <li>Cunit</li>
-      <li>Calafell</li>
-      <li>Sant Pere de Ribes</li>
-      <li>Segur de Calafell</li>
-      <li>Vilafranca del Penedès</li>
-    </ul>
+    <p class="zona-note" data-i18n="zona.sub">¿Tu jardín está en otra población? Escríbenos y lo vemos.</p>
+    <!-- [PROPOSED] Heading uses the exact owner-approved wording. The six names are in the heading only, so they are not repeated as a list. Garraf is the area, not a town. Note only: the live site also listed Segur de Calafell and Vilafranca del Penedès; they stay off this list. Do not use "Garraf y la costa del Penedès". -->
   </section>
 
-  <!-- CONTACTO -->
+  <section id="opiniones" class="wrap">
+    <!-- [OWNER] Heading, kicker and subtitle stay in the markup so they can be shown again. They are hidden with the nav link until SHOW_REVIEWS_SECTION is true in opiniones.js. The leave-a-review card below remains visible. -->
+    <div class="sec-head">
+      <div>
+        <p class="kicker" data-i18n="opiniones.kicker">Clientes</p>
+        <h2 data-i18n="opiniones.h2">Lo que dicen quienes nos encargan el jardín</h2>
+      </div>
+      <p data-i18n="opiniones.sub">Opiniones de vecinos de Sitges, Vilanova i la Geltrú y la comarca del Garraf.</p>
+    </div>
+    <div class="opiniones-grid"></div>
+  </section>
+
   <section id="contacto" class="wrap">
     <div class="form-grid">
       <div>
+        <p class="kicker" data-i18n="contacto.kicker">Contacto</p>
         <h2 data-i18n="contacto.h2">Escríbenos</h2>
         <p data-i18n="contacto.p1">Rellena estos datos y se abrirá WhatsApp con el mensaje ya escrito. Solo tienes que enviarlo.</p>
-        <p><span data-i18n="contacto.p2a">¿Prefieres hablar? Llama al</span> <a href="tel:+34674532091" style="color:var(--green);font-weight:600">674 532 091</a></p>
+        <p><span data-i18n="contacto.p2a">¿Prefieres hablar? WhatsApp / Llamadas:</span> <a href="tel:+34674532091" style="color:var(--green);font-weight:600">674 532 091</a></p>
+        <p><span data-i18n="contacto.p2b">Llamadas:</span> <a href="tel:+34682773589" style="color:var(--green);font-weight:600">682 773 589</a></p>
+        <ul class="hours-list">
+          <li data-i18n="hero.hours">Lunes a viernes, 8:00–18:00</li>
+          <li data-i18n="hero.closed">Sábados y domingos, cerrado</li>
+        </ul>
+        <div class="contact-links">
+          <a class="social" href="mailto:sitgesgreen@gmail.com">sitgesgreen@gmail.com</a>
+          <a class="social" href="https://www.instagram.com/sitges_sgreen/" target="_blank" rel="noopener" aria-label="Instagram de Jardinería Sitges Green">@sitges_sgreen</a>
+        </div>
       </div>
-
       <div class="form-box">
         <div class="field">
           <label for="nombre" data-i18n="form.nombre">Nombre</label>
@@ -264,11 +314,12 @@
         <div class="field">
           <label for="servicio" data-i18n="form.servicio">Qué necesitas</label>
           <select id="servicio">
-            <option data-i18n="servicios.s1.h">Mantenimiento de jardines</option>
-            <option data-i18n="servicios.s2.h">Diseño y paisajismo</option>
-            <option data-i18n="servicios.s3.h">Poda y tala de árboles</option>
-            <option data-i18n="servicios.s4.h">Riego y césped</option>
-            <option data-i18n="form.otra">Otra cosa</option>
+            <option value="s1" data-i18n="servicios.s1.h">Mantenimiento de jardines</option>
+            <option value="s2" data-i18n="servicios.s2.h">Diseño y paisajismo</option>
+            <option value="s3" data-i18n="servicios.s3.h">Poda y tala de árboles</option>
+            <option value="s4" data-i18n="servicios.s4.h">Riego y césped</option>
+            <option value="s5" data-i18n="servicios.s5.h">Cuidado mientras estás fuera</option>
+            <option value="otra" data-i18n="form.otra">Otra cosa</option>
           </select>
         </div>
         <div class="field">
@@ -279,15 +330,12 @@
           <label for="detalle" data-i18n="form.detalle">Cuéntanos un poco más</label>
           <textarea id="detalle" data-i18n-placeholder="form.detalle.ph" placeholder="Tamaño aproximado, estado actual, plazos…"></textarea>
         </div>
-
-        <div class="btn-row">
-          <button class="btn btn-primary" id="btn-wa" type="button" data-i18n="form.btnwa">Enviar por WhatsApp</button>
-        </div>
+        <!-- [OWNER] The contact form only opens a pre-filled WhatsApp message and does not change that behaviour. A short privacy/consent line (RGPD) is missing. If added, it would go immediately below the form fields and just above or under this "Enviar por WhatsApp" button. -->
+        <button class="btn btn-primary" id="btn-wa" type="button" data-i18n="form.btnwa">Enviar por WhatsApp</button>
         <p class="status" id="status" role="status"></p>
       </div>
     </div>
   </section>
-
 </main>
 
 <footer>
@@ -295,208 +343,251 @@
     <div class="foot-grid">
       <div>
         <h3 data-i18n="footer.h3">¿Hablamos de tu jardín?</h3>
-        <p data-i18n="footer.p">Presupuesto sin compromiso y visita en 48 horas en toda la comarca del Garraf y el Baix Penedès.</p>
+        <p data-i18n="footer.p">Visita en 24 horas en Sitges, Vilanova i la Geltrú y la comarca del Garraf.</p>
       </div>
       <div>
         <ul>
-          <li><a href="tel:+34674532091" style="font-weight:600">674 532 091</a></li>
-          <li><a href="tel:+34682773589" style="font-weight:600">682 773 589</a></li>
+          <li><a href="tel:+34674532091" style="font-weight:600">674 532 091</a> <span data-i18n="hero.tel1label">WhatsApp / Llamadas</span></li>
+          <li><a href="tel:+34682773589" style="font-weight:600">682 773 589</a> <span data-i18n="hero.tel2label">Llamadas</span></li>
           <li><a href="mailto:sitgesgreen@gmail.com">sitgesgreen@gmail.com</a></li>
           <li><a href="https://wa.me/34674532091" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a class="social" href="https://www.instagram.com/sitges_sgreen/" target="_blank" rel="noopener" aria-label="Instagram de Jardinería Sitges Green">Instagram</a></li>
         </ul>
       </div>
       <div>
         <ul>
           <li><a href="#servicios" data-i18n="nav.servicios">Servicios</a></li>
-          <li><a href="#proceso" data-i18n="footer.link.proceso">Cómo trabajamos</a></li>
-          <li><a href="#zona" data-i18n="footer.link.zona">Zona de trabajo</a></li>
-          <li><a href="#contacto" data-i18n="footer.link.contacto">Escríbenos</a></li>
+          <li><a href="#proceso" data-i18n="nav.proceso">Cómo trabajamos</a></li>
+          <li><a href="#zona" data-i18n="nav.zona">Zona</a></li>
+          <li><a href="#contacto" data-i18n="nav.contacto">Contacto</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 Sitges Green</span>
+      <span>© 2026 Jardinería Sitges Green</span>
+      <span class="tagline">Beauty is worth it.</span>
       <span data-i18n="hero.hours">Lunes a viernes, 8:00–18:00</span>
     </div>
   </div>
 </footer>
 
 <script>
-  /* ---------------- i18n ---------------- */
   var TRANSLATIONS = {
     es: {
-      "nav.servicios":"Servicios","nav.fotos":"Galería","nav.videos":"En acción","nav.opiniones":"Opiniones",
-      "hero.zone":"Garraf y Baix Penedès",
-      "hero.h1":"Tu jardín cuidado<br>todo el año.",
-      "hero.lead":"Mantenimiento, diseño, poda y riego para casas, comunidades y empresas. Presupuesto sin compromiso y visita en 48&nbsp;horas.",
-      "hero.callk":"Llámanos y lo vemos hoy mismo",
+      "nav.servicios":"Servicios","nav.trabajos":"Trabajos","nav.proceso":"Cómo trabajamos","nav.zona":"Zona","nav.opiniones":"Opiniones","nav.contacto":"Contacto",
+      "nav.llamar":"Llamar",
+      "hero.zone":"Sitges, Vilanova i la Geltrú y la comarca del Garraf",
+      "hero.h1":"Cuidar un jardín es cuidar algo vivo.",
+      "hero.lead":"Mantenimiento, diseño, poda y tala, riego y césped para casas, comunidades y empresas. Un equipo propio que trabaja con oficio y constancia, temporada tras temporada.",
+      "hero.wa":"Escríbenos por WhatsApp",
       "hero.hours":"Lunes a viernes, 8:00–18:00",
-      "hero.wa":"Escribir por WhatsApp",
-      "servicios.h2":"Servicios",
+      "hero.closed":"Sábados y domingos, cerrado",
+      "hero.tel1label":"WhatsApp / Llamadas","hero.tel2label":"Llamadas",
+      "phil.kicker":"Oficio",
+      "phil.h2":"El verde es más que un color. Representa la vida.",
+      "phil.p":"Un jardín no es un telón de fondo: pide conocimiento, tiempo y dedicación, temporada tras temporada. Mantenimiento, diseño, poda y tala, riego y césped.",
+      "servicios.kicker":"Qué hacemos","servicios.h2":"Servicios",
       "servicios.sub":"Trabajos puntuales o contratos de mantenimiento con visitas periódicas.",
       "servicios.s1.h":"Mantenimiento de jardines",
       "servicios.s1.p":"Siega, desbroce, limpieza de hojas, abonado y control de plagas. Visitas semanales, quincenales o mensuales según la temporada.",
       "servicios.s1.tag":"Todo el año",
       "servicios.s2.h":"Diseño y paisajismo",
-      "servicios.s2.p":"Proyecto completo del jardín: distribución, selección de plantas adaptadas al clima mediterráneo, caminos, iluminación y obra.",
-      "servicios.s2.tag":"Con planos previos",
+      "servicios.s2.p":"Diseñamos el jardín: distribución, plantas adaptadas al clima mediterráneo, caminos, iluminación y ejecución.",
+      "servicios.s2.tag":"Jardines nuevos y mejoras",
       "servicios.s3.h":"Poda y tala de árboles",
-      "servicios.s3.p":"Poda de formación y saneamiento, retirada de ramas peligrosas y tala controlada con retirada de restos incluida.",
-      "servicios.s3.tag":"Otoño e invierno",
+      "servicios.s3.p":"Poda de formación y saneamiento, retirada de ramas peligrosas y tala controlada.",
+      "servicios.s3.tag":"Árboles y setos",
       "servicios.s4.h":"Riego y césped",
       "servicios.s4.p":"Instalación y reparación de riego automático por goteo o aspersión, programadores, y plantación o resiembra de césped.",
-      "servicios.s4.tag":"Ahorro de agua",
-      "sobre.h2":"Gente de aquí, cuidando jardines de aquí",
-      "sobre.p1":"Sitges Green nace en el Garraf. Conocemos el clima de la costa, el viento, la tierra y las plantas que aguantan bien el verano seco y el salitre, así que el jardín no solo queda bonito el primer mes: sigue así todo el año.",
-      "sobre.p2":"Trabajamos con equipo propio, sin subcontratar, y con presupuesto cerrado antes de empezar.",
-      "sobre.stat1":"años en la zona","sobre.stat2":"poblaciones cubiertas","sobre.stat3":"para la primera visita",
-      "fotos.h2":"Jardines",
-      "fotos.sub":"Un paseo por algunos de los rincones que hemos cuidado en la zona.",
-      "videos.h2":"Un jardín en movimiento",
-      "videos.sub":"Tijeras, riego y mucho verde: mira cómo trabajamos.",
-      "videos.item":"Vídeo",
-      "videos.play":"▶ Pulsa para ver cómo trabajamos",
-      "opiniones.h2":"Lo que dicen nuestros clientes",
-      "opiniones.sub":"Opiniones reales de vecinos del Garraf y el Baix Penedès.",
-      "proceso.h2":"Cómo trabajamos",
-      "proceso.sub":"Del primer contacto al jardín terminado, sin sorpresas en el precio.",
+      "servicios.s4.tag":"Agua y suelo",
+      "servicios.s5.h":"Cuidado mientras estás fuera",
+      "servicios.s5.p":"Mantenemos el jardín con visitas regulares mientras no estás, para que lo encuentres en buenas condiciones a tu vuelta.",
+      "servicios.s5.tag":"Todo el año",
+      "aud.kicker":"Para quién","aud.h2":"Casas, comunidades y empresas","aud.sub":"El mismo oficio, adaptado a cada tipo de jardín.",
+      "aud.h.casas":"Casas particulares","aud.p.casas":"Cuidamos el jardín de casa, también mientras los dueños están fuera, para que el espacio se mantenga vivo y en orden a lo largo del año.",
+      "aud.h.com":"Comunidades","aud.p.com":"Mantenimiento regular de zonas comunes: césped, setos, riego y limpieza, con un equipo propio y una planificación clara.",
+      "aud.h.emp":"Empresas","aud.p.emp":"Cuidado de los jardines de negocios y propiedades, para que el exterior esté a la altura de quien llega cada día.",
+      "sobre.kicker":"Quiénes somos","sobre.h2":"Gente de aquí, cuidando jardines de aquí",
+      "sobre.p1":"Jardinería Sitges Green nace en la comarca del Garraf. Conocemos el clima de la costa, el viento, la tierra y las plantas que aguantan el verano seco y el salitre. Por eso el jardín no queda bonito solo el primer mes: sigue así todo el año.",
+      "sobre.p2":"Trabajamos con equipo propio y medimos el cuidado en temporadas, no en una sola visita.",
+      "sobre.note":"Llevamos +8 años en la zona.",
+      "fotos.kicker":"El trabajo","fotos.h2":"Jardines de la comarca",
+      "fotos.sub":"Algunos de los rincones que hemos cuidado en la comarca del Garraf.",
+      "videos.kicker":"En acción","videos.h2":"Cómo se ve el oficio",
+      "videos.sub":"Césped, setos y árboles: mira cómo trabajamos.",
+      "videos.play":"▶ Pulsa para ver",
+      "proceso.kicker":"El proceso","proceso.h2":"Cómo trabajamos",
+      "proceso.sub":"Del primer contacto al jardín terminado, con un equipo propio.",
       "proceso.paso1":"Paso 1","proceso.paso2":"Paso 2","proceso.paso3":"Paso 3",
       "proceso.p1.h":"Nos llamas o escribes","proceso.p1.p":"Nos cuentas qué necesitas y cómo es el espacio. Si tienes fotos, mejor.",
-      "proceso.p2.h":"Visitamos y presupuestamos","proceso.p2.p":"Vamos a verlo en un plazo de 48 horas y te pasamos un presupuesto cerrado por escrito.",
-      "proceso.p3.h":"Hacemos el trabajo","proceso.p3.p":"Fecha acordada, equipo propio y retirada de restos vegetales incluida al terminar.",
-      "zona.h2":"Dónde trabajamos","zona.sub":"Si tu población no está en la lista, pregúntanos igualmente.",
-      "footer.h3":"¿Hablamos de tu jardín?",
-      "footer.p":"Presupuesto sin compromiso y visita en 48 horas en toda la comarca del Garraf y el Baix Penedès.",
-      "footer.link.proceso":"Cómo trabajamos","footer.link.zona":"Zona de trabajo",
-      "footer.link.contacto":"Escríbenos","nav.contacto":"Contacto",
-      "contacto.h2":"Escríbenos",
+      "proceso.p2.h":"Visitamos y presupuestamos","proceso.p2.p":"Visitamos tu jardín en 24 horas y te enviamos el presupuesto por escrito.",
+      "proceso.p3.h":"Hacemos el trabajo","proceso.p3.p":"Fecha acordada, equipo propio y trabajo terminado con cuidado.",
+      "zona.kicker":"Dónde","zona.h2":"6 poblaciones en la comarca del Garraf: Sitges, Vilanova i la Geltrú, Cubelles, Cunit, Calafell y Sant Pere de Ribes",
+      "zona.sub":"¿Tu jardín está en otra población? Escríbenos y lo vemos.",
+      "opiniones.kicker":"Clientes","opiniones.h2":"Lo que dicen quienes nos encargan el jardín",
+      "opiniones.sub":"Opiniones de vecinos de Sitges, Vilanova i la Geltrú y la comarca del Garraf.",
+      "contacto.kicker":"Contacto","contacto.h2":"Escríbenos",
       "contacto.p1":"Rellena estos datos y se abrirá WhatsApp con el mensaje ya escrito. Solo tienes que enviarlo.",
-      "contacto.p2a":"¿Prefieres hablar? Llama al",
+      "contacto.p2a":"¿Prefieres hablar? WhatsApp / Llamadas:","contacto.p2b":"Llamadas:",
       "form.nombre":"Nombre","form.nombre.ph":"Tu nombre",
       "form.telefono":"Teléfono","form.telefono.ph":"Para poder llamarte",
       "form.servicio":"Qué necesitas","form.otra":"Otra cosa",
       "form.poblacion":"Población","form.poblacion.ph":"Dónde está el jardín",
       "form.detalle":"Cuéntanos un poco más","form.detalle.ph":"Tamaño aproximado, estado actual, plazos…",
       "form.btnwa":"Enviar por WhatsApp",
-      "js.faltan":"Escribe al menos tu nombre y tu teléfono.",
+      "footer.h3":"¿Hablamos de tu jardín?",
+      "footer.p":"Visita en 24 horas en Sitges, Vilanova i la Geltrú y la comarca del Garraf.",
+      "js.faltan":"Escribe al menos tu nombre y teléfono.",
       "js.sinindicar":"(sin indicar)",
-      "js.hola":"Hola, soy","js.necesito":"Necesito","js.poblacionlbl":"Población","js.telefonolbl":"Teléfono","js.detallelbl":"Detalles"
+      "js.hola":"Hola, soy","js.fromweb":"Escribo desde la web de Jardinería Sitges Green.","js.necesito":"Necesito","js.poblacionlbl":"Población","js.telefonolbl":"Teléfono","js.detallelbl":"Detalles",
+      "js.hero.waprefill":"Hola, escribo desde la web de Jardinería Sitges Green. Me gustaría hablar de mi jardín.",
+      "form.need.s1":"Mantenimiento de mi jardín","form.need.s2":"Diseño y paisajismo para mi jardín","form.need.s3":"Poda y tala de árboles","form.need.s4":"Riego y césped","form.need.s5":"Cuidado de mi jardín mientras estoy fuera","form.need.otra":"Otra cosa",
+      "meta.title":"Jardinería Sitges Green — Mantenimiento y diseño de jardines",
+      "meta.desc":"Jardinería Sitges Green. Mantenimiento, diseño, poda y tala, riego y césped en Sitges, Vilanova i la Geltrú y la comarca del Garraf."
     },
     ca: {
-      "nav.servicios":"Serveis","nav.fotos":"Galeria","nav.videos":"En acció","nav.opiniones":"Opinions",
-      "hero.zone":"Garraf i Baix Penedès",
-      "hero.h1":"El teu jardí cuidat<br>tot l'any.",
-      "hero.lead":"Manteniment, disseny, poda i reg per a cases, comunitats i empreses. Pressupost sense compromís i visita en 48&nbsp;hores.",
-      "hero.callk":"Truca'ns i ho veiem avui mateix",
+      "nav.servicios":"Serveis","nav.trabajos":"Feines","nav.proceso":"Com treballem","nav.zona":"Zona","nav.opiniones":"Opinions","nav.contacto":"Contacte",
+      "nav.llamar":"Truca",
+      "hero.zone":"Sitges, Vilanova i la Geltrú i la comarca del Garraf",
+      "hero.h1":"Cuidar un jardí és cuidar quelcom viu.",
+      "hero.lead":"Manteniment, disseny, poda i tala, reg i gespa per a cases, comunitats i empreses. Un equip propi que treballa amb ofici i constància, temporada rere temporada.",
+      "hero.wa":"Escriu-nos per WhatsApp",
       "hero.hours":"Dilluns a divendres, 8:00–18:00",
-      "hero.wa":"Escriure per WhatsApp",
-      "servicios.h2":"Serveis",
+      "hero.closed":"Dissabtes i diumenges, tancat",
+      "hero.tel1label":"WhatsApp / Trucades","hero.tel2label":"Trucades",
+      "phil.kicker":"Ofici",
+      "phil.h2":"El verd és més que un color. Representa la vida.",
+      "phil.p":"Un jardí no és un teló de fons: demana coneixement, temps i dedicació, temporada rere temporada. Manteniment, disseny, poda i tala, reg i gespa.",
+      "servicios.kicker":"Què fem","servicios.h2":"Serveis",
       "servicios.sub":"Feines puntuals o contractes de manteniment amb visites periòdiques.",
       "servicios.s1.h":"Manteniment de jardins",
-      "servicios.s1.p":"Sega, desbrossament, neteja de fulles, adobat i control de plagues. Visites setmanals, quinzenals o mensuals segons la temporada.",
+      "servicios.s1.p":"Tallar la gespa, desbrossar, netejar fulles, adobar i controlar plagues. Visites setmanals, quinzenals o mensuals segons la temporada.",
       "servicios.s1.tag":"Tot l'any",
       "servicios.s2.h":"Disseny i paisatgisme",
-      "servicios.s2.p":"Projecte complet del jardí: distribució, selecció de plantes adaptades al clima mediterrani, camins, il·luminació i obra.",
-      "servicios.s2.tag":"Amb plànols previs",
+      "servicios.s2.p":"Projecte del jardí: distribució, plantes adaptades al clima mediterrani, camins, il·luminació i obra.",
+      "servicios.s2.tag":"Jardins nous i millores",
       "servicios.s3.h":"Poda i tala d'arbres",
-      "servicios.s3.p":"Poda de formació i sanejament, retirada de branques perilloses i tala controlada amb retirada de restes inclosa.",
-      "servicios.s3.tag":"Tardor i hivern",
+      "servicios.s3.p":"Poda de formació i sanejament, retirada de branques perilloses i tala controlada.",
+      "servicios.s3.tag":"Arbres i tanques vegetals",
       "servicios.s4.h":"Reg i gespa",
       "servicios.s4.p":"Instal·lació i reparació de reg automàtic per degoteig o aspersió, programadors, i plantació o resembra de gespa.",
-      "servicios.s4.tag":"Estalvi d'aigua",
-      "sobre.h2":"Gent d'aquí, cuidant jardins d'aquí",
-      "sobre.p1":"Sitges Green neix al Garraf. Coneixem el clima de la costa, el vent, la terra i les plantes que aguanten bé l'estiu sec i la salinitat, així que el jardí no només queda bonic el primer mes: continua així tot l'any.",
-      "sobre.p2":"Treballem amb equip propi, sense subcontractar, i amb pressupost tancat abans de començar.",
-      "sobre.stat1":"anys a la zona","sobre.stat2":"poblacions cobertes","sobre.stat3":"per a la primera visita",
-      "fotos.h2":"Jardins",
-      "fotos.sub":"Una passejada per alguns dels racons que hem cuidat a la zona.",
-      "videos.h2":"Un jardí en moviment",
-      "videos.sub":"Tisores, reg i molt de verd: mira com treballem.",
-      "videos.item":"Vídeo",
-      "videos.play":"▶ Prem per veure com treballem",
-      "opiniones.h2":"El que diuen els nostres clients",
-      "opiniones.sub":"Opinions reals de veïns del Garraf i el Baix Penedès.",
-      "proceso.h2":"Com treballem",
-      "proceso.sub":"Del primer contacte al jardí acabat, sense sorpreses en el preu.",
+      "servicios.s4.tag":"Aigua i sòl",
+      "servicios.s5.h":"Cura mentre ets fora",
+      "servicios.s5.p":"Mantenim el jardí amb visites regulars mentre no hi ets, perquè el trobis en bon estat quan tornis.",
+      "servicios.s5.tag":"Tot l'any",
+      "aud.kicker":"Per a qui","aud.h2":"Cases, comunitats i empreses","aud.sub":"El mateix ofici, adaptat a cada tipus de jardí.",
+      "aud.h.casas":"Cases particulars","aud.p.casas":"Cuidem el jardí de casa, també mentre els propietaris són fora, perquè l'espai es mantingui viu i en ordre tot l'any.",
+      "aud.h.com":"Comunitats","aud.p.com":"Manteniment regular de zones comunes: gespa, tanques vegetals, reg i neteja, amb un equip propi i una planificació clara.",
+      "aud.h.emp":"Empreses","aud.p.emp":"Cura dels jardins de negocis i propietats, perquè l'exterior estigui a l'altura de qui hi arriba cada dia.",
+      "sobre.kicker":"Qui som","sobre.h2":"Gent d'aquí, cuidant jardins d'aquí",
+      "sobre.p1":"Jardinería Sitges Green neix a la comarca del Garraf. Coneixem el clima de la costa, el vent, la terra i les plantes que aguanten l'estiu sec i la sal del mar. Per això el jardí no només queda bonic el primer mes: continua així tot l'any.",
+      "sobre.p2":"Treballem amb equip propi i entenem la cura per temporades, no per una sola visita.",
+      "sobre.note":"Portem +8 anys a la zona.",
+      "fotos.kicker":"La feina","fotos.h2":"Jardins de la comarca",
+      "fotos.sub":"Alguns dels racons que hem cuidat a la comarca del Garraf.",
+      "videos.kicker":"En acció","videos.h2":"Així es veu la feina",
+      "videos.sub":"Gespa, tanques vegetals i arbres: mira com treballem.",
+      "videos.play":"▶ Prem per veure",
+      "proceso.kicker":"El procés","proceso.h2":"Com treballem",
+      "proceso.sub":"Del primer contacte al jardí acabat, amb un equip propi.",
       "proceso.paso1":"Pas 1","proceso.paso2":"Pas 2","proceso.paso3":"Pas 3",
       "proceso.p1.h":"Ens truques o escrius","proceso.p1.p":"Ens expliques què necessites i com és l'espai. Si tens fotos, millor.",
-      "proceso.p2.h":"Visitem i pressupostem","proceso.p2.p":"Ho anem a veure en un termini de 48 hores i et passem un pressupost tancat per escrit.",
-      "proceso.p3.h":"Fem la feina","proceso.p3.p":"Data acordada, equip propi i retirada de restes vegetals inclosa en acabar.",
-      "zona.h2":"On treballem","zona.sub":"Si la teva població no és a la llista, pregunta'ns igualment.",
-      "footer.h3":"Parlem del teu jardí?",
-      "footer.p":"Pressupost sense compromís i visita en 48 hores a tota la comarca del Garraf i el Baix Penedès.",
-      "footer.link.proceso":"Com treballem","footer.link.zona":"Zona de treball",
-      "footer.link.contacto":"Escriu-nos","nav.contacto":"Contacte",
-      "contacto.h2":"Escriu-nos",
+      "proceso.p2.h":"Visitem i pressupostem","proceso.p2.p":"Visitem el teu jardí en 24 hores i t'enviem el pressupost per escrit.",
+      "proceso.p3.h":"Fem la feina","proceso.p3.p":"Data acordada, equip propi i feina acabada amb cura.",
+      "zona.kicker":"On","zona.h2":"6 poblacions a la comarca del Garraf: Sitges, Vilanova i la Geltrú, Cubelles, Cunit, Calafell i Sant Pere de Ribes",
+      "zona.sub":"El teu jardí és en una altra població? Escriu-nos i ho mirem.",
+      "opiniones.kicker":"Clients","opiniones.h2":"El que diuen els qui ens encarreguen el jardí",
+      "opiniones.sub":"Opinions de veïns de Sitges, Vilanova i la Geltrú i la comarca del Garraf.",
+      "contacto.kicker":"Contacte","contacto.h2":"Escriu-nos",
       "contacto.p1":"Omple aquestes dades i s'obrirà WhatsApp amb el missatge ja escrit. Només l'has d'enviar.",
-      "contacto.p2a":"Prefereixes parlar? Truca al",
+      "contacto.p2a":"Prefereixes parlar? WhatsApp / Trucades:","contacto.p2b":"Trucades:",
       "form.nombre":"Nom","form.nombre.ph":"El teu nom",
       "form.telefono":"Telèfon","form.telefono.ph":"Per poder-te trucar",
       "form.servicio":"Què necessites","form.otra":"Una altra cosa",
       "form.poblacion":"Població","form.poblacion.ph":"On és el jardí",
       "form.detalle":"Explica'ns una mica més","form.detalle.ph":"Mida aproximada, estat actual, terminis…",
       "form.btnwa":"Enviar per WhatsApp",
+      "footer.h3":"Parlem del teu jardí?",
+      "footer.p":"Visita en 24 hores a Sitges, Vilanova i la Geltrú i la comarca del Garraf.",
       "js.faltan":"Escriu almenys el teu nom i telèfon.",
       "js.sinindicar":"(sense indicar)",
-      "js.hola":"Hola, sóc","js.necesito":"Necessito","js.poblacionlbl":"Població","js.telefonolbl":"Telèfon","js.detallelbl":"Detalls"
+      "js.hola":"Hola, sóc","js.fromweb":"Escric des de la web de Jardinería Sitges Green.","js.necesito":"Necessito","js.poblacionlbl":"Població","js.telefonolbl":"Telèfon","js.detallelbl":"Detalls",
+      "js.hero.waprefill":"Hola, escric des de la web de Jardinería Sitges Green. M'agradaria parlar del meu jardí.",
+      "form.need.s1":"Manteniment del meu jardí","form.need.s2":"Disseny i paisatgisme per al meu jardí","form.need.s3":"Poda i tala d'arbres","form.need.s4":"Reg i gespa","form.need.s5":"Cura del meu jardí mentre sóc fora","form.need.otra":"Una altra cosa",
+      "meta.title":"Jardinería Sitges Green — Manteniment i disseny de jardins",
+      "meta.desc":"Jardinería Sitges Green. Manteniment, disseny, poda i tala, reg i gespa a Sitges, Vilanova i la Geltrú i la comarca del Garraf."
     },
     en: {
-      "nav.servicios":"Services","nav.fotos":"Gallery","nav.videos":"In action","nav.opiniones":"Reviews",
-      "hero.zone":"Garraf & Baix Penedès",
-      "hero.h1":"Your garden cared for<br>all year round.",
-      "hero.lead":"Maintenance, design, pruning and irrigation for homes, communities and businesses. Free quote and a visit within 48&nbsp;hours.",
-      "hero.callk":"Call us and we'll come today",
-      "hero.hours":"Monday to Friday, 8am–6pm",
-      "hero.wa":"Message on WhatsApp",
-      "servicios.h2":"Services",
+      "nav.servicios":"Services","nav.trabajos":"Work","nav.proceso":"How we work","nav.zona":"Area","nav.opiniones":"Reviews","nav.contacto":"Contact",
+      "nav.llamar":"Call",
+      "hero.zone":"Sitges, Vilanova i la Geltrú and the Garraf area",
+      "hero.h1":"To care for a garden is to care for something living.",
+      "hero.lead":"Maintenance, design, pruning and tree felling, irrigation and lawns for homes, communities and businesses. Our own team, working with craft and consistency, season after season.",
+      "hero.wa":"Message us on WhatsApp",
+      "hero.hours":"Monday to Friday, 8:00–18:00",
+      "hero.closed":"Closed Saturday and Sunday",
+      "hero.tel1label":"WhatsApp / Calls","hero.tel2label":"Calls",
+      "phil.kicker":"Craft",
+      "phil.h2":"Green is more than a colour. It represents life.",
+      "phil.p":"A garden is not a backdrop. It asks for knowledge, time and dedication, season after season. Maintenance, design, pruning and tree felling, irrigation and lawns.",
+      "servicios.kicker":"What we do","servicios.h2":"Services",
       "servicios.sub":"One-off jobs or maintenance contracts with regular visits.",
       "servicios.s1.h":"Garden maintenance",
-      "servicios.s1.p":"Mowing, clearing, leaf removal, fertilising and pest control. Weekly, fortnightly or monthly visits depending on the season.",
-      "servicios.s1.tag":"All year round",
-      "servicios.s2.h":"Design & landscaping",
-      "servicios.s2.p":"Full garden project: layout, plants suited to the Mediterranean climate, paths, lighting and construction work.",
-      "servicios.s2.tag":"With plans first",
-      "servicios.s3.h":"Pruning & tree felling",
-      "servicios.s3.p":"Formative and health pruning, removal of dangerous branches and controlled felling, with debris removal included.",
-      "servicios.s3.tag":"Autumn & winter",
-      "servicios.s4.h":"Irrigation & lawns",
+      "servicios.s1.p":"Lawn mowing, brush clearing, leaf removal, fertilising and pest control. Weekly, fortnightly or monthly visits depending on the season.",
+      "servicios.s1.tag":"All year",
+      "servicios.s2.h":"Design and landscaping",
+      "servicios.s2.p":"The garden project: layout, plants suited to the Mediterranean climate, paths, lighting and construction.",
+      "servicios.s2.tag":"New gardens and improvements",
+      "servicios.s3.h":"Pruning and tree felling",
+      "servicios.s3.p":"Formative and health pruning, removal of dangerous branches and controlled felling.",
+      "servicios.s3.tag":"Trees and hedges",
+      "servicios.s4.h":"Irrigation and lawns",
       "servicios.s4.p":"Installation and repair of drip or sprinkler irrigation, controllers, and lawn planting or overseeding.",
-      "servicios.s4.tag":"Water-saving",
-      "sobre.h2":"Local people, looking after local gardens",
-      "sobre.p1":"Sitges Green was born in the Garraf area. We know the coastal climate, the wind, the soil and the plants that handle the dry summer and sea salt well, so the garden doesn't just look good for the first month — it stays that way all year.",
-      "sobre.p2":"We work with our own crew, no subcontracting, and a fixed quote before we start.",
-      "sobre.stat1":"years in the area","sobre.stat2":"towns covered","sobre.stat3":"for the first visit",
-      "fotos.h2":"Gardens",
-      "fotos.sub":"A stroll through some of the corners we've looked after around the area.",
-      "videos.h2":"A garden in motion",
-      "videos.sub":"Shears, sprinklers and plenty of green: see how we work.",
-      "videos.item":"Video",
-      "videos.play":"▶ Press to see how we work",
-      "opiniones.h2":"What our customers say",
-      "opiniones.sub":"Real reviews from neighbours in Garraf and Baix Penedès.",
-      "proceso.h2":"How we work",
-      "proceso.sub":"From first contact to finished garden, no surprises on the price.",
+      "servicios.s4.tag":"Water and soil",
+      "servicios.s5.h":"Care while you're away",
+      "servicios.s5.p":"We maintain the garden with regular visits while you're away, so it's in good condition when you return.",
+      "servicios.s5.tag":"All year",
+      "aud.kicker":"Who we work for","aud.h2":"Homes, communities and businesses","aud.sub":"The same craft, fitted to each kind of garden.",
+      "aud.h.casas":"Private homes","aud.p.casas":"We look after the garden at home, including while the owners are away, so the space stays alive and well kept through the year.",
+      "aud.h.com":"Communities","aud.p.com":"Regular care of shared grounds: lawns, hedges, irrigation and brush clearing, with our own team and a clear plan.",
+      "aud.h.emp":"Businesses","aud.p.emp":"Care for the gardens of businesses and properties, so the grounds are in good condition for everyone who arrives.",
+      "sobre.kicker":"About us","sobre.h2":"Local people, looking after local gardens",
+      "sobre.p1":"Jardinería Sitges Green was born in the Garraf area. We know the coastal climate, the wind, the soil and the plants that cope with a dry summer and sea salt. That is why the garden doesn't just look good for the first month — it stays that way all year.",
+      "sobre.p2":"We work with our own team, and we measure care over seasons, not a single visit.",
+      "sobre.note":"We have been in the area for +8 years.",
+      "fotos.kicker":"The work","fotos.h2":"Gardens of the area",
+      "fotos.sub":"Some of the places we have looked after in the Garraf area.",
+      "videos.kicker":"In action","videos.h2":"What the craft looks like",
+      "videos.sub":"Lawns, hedges and trees: see how we work.",
+      "videos.play":"Watch",
+      "proceso.kicker":"The process","proceso.h2":"How we work",
+      "proceso.sub":"From first contact to a finished garden, with our own team.",
       "proceso.paso1":"Step 1","proceso.paso2":"Step 2","proceso.paso3":"Step 3",
       "proceso.p1.h":"You call or message us","proceso.p1.p":"Tell us what you need and what the space is like. Photos help.",
-      "proceso.p2.h":"We visit and quote","proceso.p2.p":"We'll come see it within 48 hours and give you a fixed quote in writing.",
-      "proceso.p3.h":"We do the work","proceso.p3.p":"Agreed date, our own crew, and plant debris removal included when finished.",
-      "zona.h2":"Where we work","zona.sub":"If your town isn't on the list, ask us anyway.",
-      "footer.h3":"Let's talk about your garden",
-      "footer.p":"Free quote and a visit within 48 hours across the whole Garraf and Baix Penedès area.",
-      "footer.link.proceso":"How we work","footer.link.zona":"Service area",
-      "footer.link.contacto":"Write to us","nav.contacto":"Contact",
-      "contacto.h2":"Write to us",
-      "contacto.p1":"Fill in your details and WhatsApp will open with the message already written. Just hit send.",
-      "contacto.p2a":"Prefer to talk? Call",
+      "proceso.p2.h":"We visit and quote","proceso.p2.p":"We visit within 24 hours and send you a written quote.",
+      "proceso.p3.h":"We do the work","proceso.p3.p":"An agreed date, our own team, and work finished with care.",
+      "zona.kicker":"Where","zona.h2":"Six towns across the Garraf area: Sitges, Vilanova i la Geltrú, Cubelles, Cunit, Calafell and Sant Pere de Ribes",
+      "zona.sub":"Garden somewhere else? Message us and we'll see.",
+      "opiniones.kicker":"Clients","opiniones.h2":"What our clients say",
+      "opiniones.sub":"Reviews from neighbours in Sitges, Vilanova i la Geltrú and the Garraf area.",
+      "contacto.kicker":"Contact","contacto.h2":"Write to us",
+      "contacto.p1":"Fill in your details and WhatsApp will open with the message already written. You only have to send it.",
+      "contacto.p2a":"Prefer to talk? WhatsApp / Calls:","contacto.p2b":"Calls:",
       "form.nombre":"Name","form.nombre.ph":"Your name",
-      "form.telefono":"Phone","form.telefono.ph":"So we can call you back",
+      "form.telefono":"Phone","form.telefono.ph":"So we can call you",
       "form.servicio":"What you need","form.otra":"Something else",
       "form.poblacion":"Town","form.poblacion.ph":"Where the garden is",
-      "form.detalle":"Tell us a bit more","form.detalle.ph":"Approximate size, current state, timing…",
+      "form.detalle":"Tell us a little more","form.detalle.ph":"Approximate size, current state, timing…",
       "form.btnwa":"Send via WhatsApp",
+      "footer.h3":"Shall we talk about your garden?",
+      "footer.p":"A visit within 24 hours in Sitges, Vilanova i la Geltrú and the Garraf area.",
       "js.faltan":"Please enter at least your name and phone number.",
       "js.sinindicar":"(not specified)",
-      "js.hola":"Hi, I'm","js.necesito":"I need","js.poblacionlbl":"Town","js.telefonolbl":"Phone","js.detallelbl":"Details"
+      "js.hola":"Hi, I'm","js.fromweb":"I'm writing from the Jardinería Sitges Green website.","js.necesito":"I need","js.poblacionlbl":"Town","js.telefonolbl":"Phone","js.detallelbl":"Details",
+      "js.hero.waprefill":"Hi, I'm writing from the Jardinería Sitges Green website. I'd like to talk about my garden.",
+      "form.need.s1":"Maintenance of my garden","form.need.s2":"Design and landscaping for my garden","form.need.s3":"Pruning and tree felling","form.need.s4":"Irrigation and lawns","form.need.s5":"Care of my garden while I'm away","form.need.otra":"Something else",
+      "meta.title":"Jardinería Sitges Green — Garden maintenance and design",
+      "meta.desc":"Jardinería Sitges Green. Maintenance, design, pruning and tree felling, irrigation and lawns in Sitges, Vilanova i la Geltrú and the Garraf area."
     }
   };
 
@@ -514,32 +605,54 @@
     document.querySelectorAll(".lang-switch button").forEach(function(btn){
       btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
     });
+    if(dict["meta.title"]) document.title = dict["meta.title"];
+    var desc = document.querySelector('meta[name="description"]');
+    if(desc && dict["meta.desc"]) desc.setAttribute("content", dict["meta.desc"]);
+    var ogd = document.querySelector('meta[property="og:description"]');
+    if(ogd && dict["meta.desc"]) ogd.setAttribute("content", dict["meta.desc"]);
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if(ogt && dict["meta.title"]) ogt.setAttribute("content", dict["meta.title"]);
     window.CURRENT_LANG = lang;
+    var heroWa = document.getElementById("hero-wa");
+    if(heroWa && dict["js.hero.waprefill"]){
+      heroWa.href = "https://wa.me/34674532091?text=" + encodeURIComponent(dict["js.hero.waprefill"]);
+    }
     try{ localStorage.setItem("sg_lang", lang); }catch(e){}
+    try{
+      var u = new URL(window.location.href);
+      u.searchParams.set("lang", lang);
+      history.replaceState(null, "", u.pathname + u.search + u.hash);
+    }catch(e){}
   }
 
   document.querySelectorAll(".lang-switch button").forEach(function(btn){
     btn.addEventListener("click", function(){ applyLang(btn.getAttribute("data-lang")); });
   });
 
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    document.querySelectorAll(".hero-media video").forEach(function(v){ v.removeAttribute("autoplay"); v.pause(); });
+  }
+
   document.querySelectorAll(".video-item video").forEach(function(v){
-    var item = v.parentNode;
+    var item = v.closest(".video-item");
+    if(!item) return;
     v.addEventListener("play", function(){ item.classList.add("playing"); });
     v.addEventListener("ended", function(){ item.classList.remove("playing"); });
   });
 
   (function(){
     var saved = "es";
-    try{ saved = localStorage.getItem("sg_lang") || "es"; }catch(e){}
+    try{
+      var q = new URL(window.location.href).searchParams.get("lang");
+      if(q && TRANSLATIONS[q]) saved = q;
+      else saved = localStorage.getItem("sg_lang") || "es";
+    }catch(e){}
     applyLang(saved);
   })();
 
-  /* ---------------- formulario ---------------- */
   var PHONE = "34674532091";
-
   function val(id){ var el = document.getElementById(id); return el ? el.value.trim() : ""; }
   function t(key){ var d = TRANSLATIONS[window.CURRENT_LANG] || TRANSLATIONS.es; return d[key] !== undefined ? d[key] : key; }
-
   function buildMessage(){
     var nombre = val("nombre");
     var tel = val("telefono");
@@ -549,23 +662,28 @@
       return null;
     }
     document.getElementById("status").textContent = "";
+    var svc = document.getElementById("servicio");
+    var needKey = "form.need." + ((svc && svc.value) || "otra");
+    var need = t(needKey);
+    if(need === needKey) need = val("servicio");
     var lineas = [
       t("js.hola") + " " + nombre + ".",
-      t("js.necesito") + ": " + val("servicio"),
+      t("js.fromweb"),
+      t("js.necesito") + ": " + need,
       t("js.poblacionlbl") + ": " + (val("poblacion") || t("js.sinindicar")),
       t("js.telefonolbl") + ": " + tel
     ];
     var detalle = val("detalle");
     if(detalle) lineas.push(t("js.detallelbl") + ": " + detalle);
-    return lineas.join("\n");
+    return lineas.join("\\n");
   }
-
   document.getElementById("btn-wa").addEventListener("click", function(){
     var msg = buildMessage();
     if(!msg) return;
     window.open("https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
   });
 </script>
-<script src="supabase-config.js"></script>
+<script src="reviews-config.js"></script>
 <script src="opiniones.js"></script>
 </body>
+</html>
