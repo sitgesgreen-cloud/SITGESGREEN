@@ -1,0 +1,8 @@
+This folder bundles two font families already present on the build machine,
+both published under the SIL Open Font License, Version 1.1:
+
+- Bricolage Grotesque (The Bricolage Grotesque Project authors)
+- Karla (Jonny Pinhorn, typographies.fr)
+
+No fonts were purchased or downloaded from a paid source for this draft.
+See https://openfontlicense.org/ for the licence text.
