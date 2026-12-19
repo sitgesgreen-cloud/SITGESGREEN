@@ -301,3 +301,11 @@ body.reviews-pending #opiniones .opiniones-grid,
 body.reviews-pending .op-empty{display:none !important}
 body.reviews-pending #opiniones{padding-top:28px;padding-bottom:40px}
 body.reviews-pending #opiniones .op-cta{margin-top:0}
+
+/* ES video trio */
+.video-grid-3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;margin-top:28px}
+.video-card{margin:0}
+.video-grid-3 .video-item{aspect-ratio:9/16}
+.video-grid-3 .video-item video{object-fit:contain}
+.video-card figcaption{margin-top:10px;font-size:.95rem;color:var(--green);font-weight:600}
+@media(max-width:800px){.video-grid-3{grid-template-columns:1fr;max-width:420px}}
